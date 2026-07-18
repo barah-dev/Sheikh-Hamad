@@ -1,0 +1,135 @@
+html{
+    scroll-behavior:smooth;
+}
+
+nav{
+    background-color:#8A1538;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero img{
+    width:320px;
+    border-radius:8px;
+}
+
+.biography{
+    max-width:900px;
+    margin:0 auto;
+    padding:30px;
+}
+
+section h2{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:40px;
+    font-weight:bold;
+}
+
+p{
+    text-align:center;
+}
+
+.biography p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+hr{
+    width:90%;
+    margin:40px auto;
+    border:none;
+    border-top:1px solid #b8b8b8;
+}
+section p {
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+.legacy p{
+    font-size:20px;
+    line-height:1.8;
+}
+/* ===== Timeline ===== */
+
+#Timeline{
+    padding:60px 10%;
+}
+
+#Timeline h2{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.event{
+    display:flex;
+    gap:40px;
+    margin-bottom:40px;
+    align-items:flex-start;
+}
+
+.year{
+    min-width:90px;
+    font-size:28px;
+    font-weight:bold;
+    color:#8A1538;
+}
+
+.info{
+    border-left:4px solid #8A1538;
+    padding-left:20px;
+}
+
+.info h3{
+    margin:0 0 10px;
+}
+
+.info p{
+    margin:0;
+    line-height:1.6;
+}
+.dua{
+    max-width:800px;
+    margin:0 auto;
+    padding:30px;
+    font-size:22px;
+    line-height:1.8;
+    font-style:italic;
+    border-left:5px solid #8A1538;
+    background:#f8f8f8;
+    border-radius:10px;
+}
+.top-button{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #8A1538;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.top-button:hover{
+    background-color: #6b102c;
+    transform: translateY(-3px);
+}
